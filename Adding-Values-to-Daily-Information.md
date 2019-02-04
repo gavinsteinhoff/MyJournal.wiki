@@ -6,6 +6,6 @@ Run `Add-Migration {changeDesc} -Context MyJournalContext` command from the Pack
 
 Run `Update-Database -Context MyJournalContext` command from the Package Management Console. 
 
-
+You can then remake the controller, or add the new items to the controller and the views.
 
 
